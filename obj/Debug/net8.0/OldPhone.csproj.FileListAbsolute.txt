@@ -1,0 +1,14 @@
+/Users/pyaephyoshan/programming/DotNet_Projects/pps/OldPhone/bin/Debug/net8.0/OldPhone
+/Users/pyaephyoshan/programming/DotNet_Projects/pps/OldPhone/bin/Debug/net8.0/OldPhone.deps.json
+/Users/pyaephyoshan/programming/DotNet_Projects/pps/OldPhone/bin/Debug/net8.0/OldPhone.runtimeconfig.json
+/Users/pyaephyoshan/programming/DotNet_Projects/pps/OldPhone/bin/Debug/net8.0/OldPhone.dll
+/Users/pyaephyoshan/programming/DotNet_Projects/pps/OldPhone/bin/Debug/net8.0/OldPhone.pdb
+/Users/pyaephyoshan/programming/DotNet_Projects/pps/OldPhone/obj/Debug/net8.0/OldPhone.GeneratedMSBuildEditorConfig.editorconfig
+/Users/pyaephyoshan/programming/DotNet_Projects/pps/OldPhone/obj/Debug/net8.0/OldPhone.AssemblyInfoInputs.cache
+/Users/pyaephyoshan/programming/DotNet_Projects/pps/OldPhone/obj/Debug/net8.0/OldPhone.AssemblyInfo.cs
+/Users/pyaephyoshan/programming/DotNet_Projects/pps/OldPhone/obj/Debug/net8.0/OldPhone.csproj.CoreCompileInputs.cache
+/Users/pyaephyoshan/programming/DotNet_Projects/pps/OldPhone/obj/Debug/net8.0/OldPhone.dll
+/Users/pyaephyoshan/programming/DotNet_Projects/pps/OldPhone/obj/Debug/net8.0/refint/OldPhone.dll
+/Users/pyaephyoshan/programming/DotNet_Projects/pps/OldPhone/obj/Debug/net8.0/OldPhone.pdb
+/Users/pyaephyoshan/programming/DotNet_Projects/pps/OldPhone/obj/Debug/net8.0/OldPhone.genruntimeconfig.cache
+/Users/pyaephyoshan/programming/DotNet_Projects/pps/OldPhone/obj/Debug/net8.0/ref/OldPhone.dll
